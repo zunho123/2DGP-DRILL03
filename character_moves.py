@@ -33,8 +33,15 @@ def move_ractangle():
     move_left()
     move_down()
 
+def move_triup():
+
+def move_tridown():
+    pass
+
 def move_triangle():
-    print("MOVE_TRIANGLE")
+    move_right()
+    move_triup()
+    move_tridown()
 
 def move_circle():
     r = 210
