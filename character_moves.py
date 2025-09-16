@@ -54,7 +54,14 @@ def move_triup():
     move_xy(780, 90, con_x, con_y, per_frame=5)
 
 def move_tridown():
-    pass
+    left_x = 400
+    right_x = 780
+    base_y = 90
+    base = right_x - left_x
+    hei = (math.sqrt(3) / 2) * base
+    con_x = (left_x + right_x) / 2
+    con_y = base_y + hei
+    move_xy(con_x, con_y, left_x, base_y, per_frame=5)
 
 def move_triangle():
     move_right()
