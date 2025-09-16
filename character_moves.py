@@ -4,6 +4,11 @@ import math
 open_canvas()
 boy = load_image('character.png')
 
+def draw_always(x: float, y: float):
+    clear_canvas_now()
+    boy.draw_now(x, y)
+    delay(0.01)
+
 def move_ractangle():
     print("MOVE_RACTANGLE")
 
@@ -15,9 +20,7 @@ def move_circle():
     for deg in range(0, 360):
         x = r * math.cos(math.radians(deg)) + 400
         y = r * math.sin(math.radians(deg)) + 300
-        clear_canvas_now()
-        boy.draw_now(x, y)
-        delay(0.01)
+        draw_always(x, y)
 
 while True:
     move_ractangle()
