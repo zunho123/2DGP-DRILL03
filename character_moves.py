@@ -24,7 +24,8 @@ def move_left():
         draw_always(x, 570)
 
 def move_down():
-    pass
+    for y in range(570, 90, -5):
+        draw_always(20, y)
 
 def move_ractangle():
     move_right()
