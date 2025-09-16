@@ -33,7 +33,25 @@ def move_ractangle():
     move_left()
     move_down()
 
+def move_xy(x0, y0, x1, y1, per_frame=5):
+    dx, dy = x1 - x0, y1 - y0
+    dist = math.hypot(dx, dy)
+    steps = max(1, int(dist / per_frame))
+    for i in range(steps + 1):
+        t = i / steps
+        x = x0 + dx * t
+        y = y0 + dy * t
+        draw_always(x, y)
+
 def move_triup():
+    left_x = 400
+    right_x = 780
+    base_y = 90
+    base = right_x - left_x
+    hei = (math.sqrt(3)/2) * base
+    con_x = (left_x + right_x) / 2
+    con_y = base_y + hei
+    move_xy(780, 90, con_x, con_y, per_frame=5)
 
 def move_tridown():
     pass
