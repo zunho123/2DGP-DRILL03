@@ -12,7 +12,8 @@ def draw_always(x: float, y: float):
     delay(0.01)
 
 def move_right():
-    pass
+    for x in range(400, 780, 5):
+        draw_always(x, 90)
 
 def move_up():
     pass
