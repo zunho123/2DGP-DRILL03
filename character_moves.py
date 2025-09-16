@@ -16,7 +16,8 @@ def move_right():
         draw_always(x, 90)
 
 def move_up():
-    pass
+    for y in range(90, 570, 5):
+        draw_always(780, y)
 
 def move_left():
     pass
