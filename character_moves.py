@@ -11,8 +11,23 @@ def draw_always(x: float, y: float):
     boy.draw_now(x, y)
     delay(0.01)
 
+def move_right():
+    pass
+
+def move_up():
+    pass
+
+def move_left():
+    pass
+
+def move_down():
+    pass
+
 def move_ractangle():
-    print("MOVE_RACTANGLE")
+    move_right()
+    move_up()
+    move_left()
+    move_down()
 
 def move_triangle():
     print("MOVE_TRIANGLE")
