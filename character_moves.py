@@ -20,7 +20,8 @@ def move_up():
         draw_always(780, y)
 
 def move_left():
-    pass
+    for x in range(780, 20, -5):
+        draw_always(x, 570)
 
 def move_down():
     pass
