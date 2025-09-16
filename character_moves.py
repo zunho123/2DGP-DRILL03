@@ -3,13 +3,13 @@ from pico2d import *
 open_canvas()
 
 def move_ractangle():
-    pass
+    print("MOVE_RACTANGLE")
 
 def move_triangle():
-    pass
+    print("MOVE_TRIANGLE")
 
 def move_circle():
-    pass
+    print("MOVE_CIRCLE")
 
 while True:
     move_ractangle()
